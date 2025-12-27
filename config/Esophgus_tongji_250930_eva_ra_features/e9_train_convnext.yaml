@@ -1,0 +1,28 @@
+
+# train
+train_batch_size: 2
+val_batch_size: 2
+early_stop: 50
+
+start_epochs: 0
+num_epochs: 300
+save_epochs: 50
+
+# parameters
+seed: 77
+
+num_classes: 2
+num_workers: 0
+
+# AdamW
+lr: 5e-5
+beta1: 0.9
+beta2: 0.99
+
+# CosineAnnealingWarmRestarts
+T_0: 10
+T_mult: 2
+eta_min: 1e-6
+
+#lamba for loss2
+lamb: 1
